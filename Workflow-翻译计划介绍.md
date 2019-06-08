@@ -1,4 +1,3 @@
-# Awesome-Bioinformatics-Workflow-Chinese wiki
 
 ## 项目来历
 
